@@ -7,5 +7,6 @@
   "dmg": {
     "url": "https://github.com/ahmetbsbnr/coretend/releases/download/v2.3.0/CoreTend-2.3.0-universal.zip",
     "sha256": "2f22bb603ce49c06369c4dc9ab05a8b4e44781e1b90e16e27fb00cef8b88fdb5"
-  }
+  },
+  "appStore": "review"
 }

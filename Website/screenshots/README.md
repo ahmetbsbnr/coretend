@@ -1,11 +1,9 @@
-# Captures réelles — Serre affinée (décision 0009)
+# Captures réelles de la 3.0
 
-Capturées le 15 octobre 2026 sur macOS 27 arm64 avec `python3 Scripts/capture_screens.py --in-use`,
-depuis le paquet local de `next` (non signé, non publié), dans un HOME, un store et une fausse
-Corbeille temporaires (`CORETEND_TEST_TRASH_DIR` sous le store de fixture), remplis du dossier de
-démonstration du script (fichiers aléatoires, faux caches) ; Apps lit `/System/Applications` en
-lecture seule. Fenêtre 1440 × 900 points ; images
-1440 × 900 pixels (fenêtre ouverte sur l'écran externe 1×, comme les captures 2.1).
+Capturées le 24 décembre 2026 sur macOS 27 arm64 avec
+`CORETEND_DEMO_SHOWCASE=1 CORETEND_DEMO_SMALL_FILES=40 python3 Scripts/capture_screens.py --in-use`, depuis un paquet
+local de `refonte` (non signé, non publié), dans un HOME, un store et une fausse Corbeille temporaires. Les apps, leurs icônes et les
+fichiers sont inventés par le script. Fenêtre 1440 × 900 points ; images 2880 × 1800 pixels (écran Retina).
 
 Surfaces : Accueil, Espace, Nettoyer, Apps, Historique et premier lancement, FR/EN, clair/sombre.
 Aucune donnée du dossier personnel réel, aucune opération Corbeille, rien cliqué. Les mesures du
