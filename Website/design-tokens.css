@@ -1,56 +1,40 @@
 /* Generated from Sources/DesignSystem/Palette.swift by Scripts/export_design_tokens.py. */
 :root {
   color-scheme: dark;
-  --ct-canvas: #051519;
-  --ct-paper: #17363E;
-  --ct-raised: #1D404A;
-  --ct-inset: #0B2229;
-  --ct-wall: #0B2B32;
-  --ct-on-wall: #EAF6F8;
-  --ct-door: #12414B;
-  --ct-door-alternate: #1B5561;
-  --ct-ink: #F2FAFB;
-  --ct-secondary-ink: #B3CBD0;
-  --ct-tertiary-ink: #A3BDC3;
-  --ct-separator: #48666D;
-  --ct-outline: #7E9CA3;
-  --ct-accent: #F2FAFB;
-  --ct-on-accent: #07242A;
-  --ct-caution: #F5C62E;
-  --ct-danger: #FF8F78;
-  --ct-focus: #F2FAFB;
-  --ct-stub-safe: #7CC6E4;
-  --ct-stub-check: #F5C62E;
-  --ct-stub-risk: #FF8F78;
-  --ct-on-stub: #081D22;
-  --ct-on-stub-risk: #240600;
+  --ct-canvas: #0F2019;
+  --ct-sidebar: #0B1913;
+  --ct-surface: #14291F;
+  --ct-raised-surface: #183126;
+  --ct-deep: #0A1510;
+  --ct-separator: #2C4A37;
+  --ct-strong-separator: #5F8A6C;
+  --ct-ink: #EEF1E6;
+  --ct-secondary-ink: #C3CDB9;
+  --ct-tertiary-ink: #8FA088;
+  --ct-accent: #9BE36D;
+  --ct-on-accent: #0B1913;
+  --ct-caution: #E8B64A;
+  --ct-danger: #E98A63;
+  --ct-focus: #9BE36D;
 }
 
 @media (prefers-color-scheme: light) {
   :root {
     color-scheme: light;
-    --ct-canvas: #C4D6DB;
-    --ct-paper: #FFFFFF;
-    --ct-raised: #F1F6F7;
-    --ct-inset: #B3C8CE;
-    --ct-wall: #0D4B57;
-    --ct-on-wall: #FFFFFF;
-    --ct-door: #0D4B57;
-    --ct-door-alternate: #176472;
-    --ct-ink: #081D22;
-    --ct-secondary-ink: #3B5258;
-    --ct-tertiary-ink: #3C5359;
-    --ct-separator: #8FA9B0;
-    --ct-outline: #4C6871;
-    --ct-accent: #0D4B57;
-    --ct-on-accent: #FFFFFF;
-    --ct-caution: #664900;
-    --ct-danger: #922410;
-    --ct-focus: #0D4B57;
-    --ct-stub-safe: #A9DDF3;
-    --ct-stub-check: #FFD23F;
-    --ct-stub-risk: #B8321A;
-    --ct-on-stub: #081D22;
-    --ct-on-stub-risk: #FFFFFF;
+    --ct-canvas: #E7EFE4;
+    --ct-sidebar: #DCE7D8;
+    --ct-surface: #ECF3E7;
+    --ct-raised-surface: #F3F8F0;
+    --ct-deep: #D3E0CF;
+    --ct-separator: #BFD0C1;
+    --ct-strong-separator: #65826D;
+    --ct-ink: #10261C;
+    --ct-secondary-ink: #35503F;
+    --ct-tertiary-ink: #4F6557;
+    --ct-accent: #2C6E35;
+    --ct-on-accent: #F4F8F1;
+    --ct-caution: #8A5A00;
+    --ct-danger: #A9431C;
+    --ct-focus: #2C6E35;
   }
 }
