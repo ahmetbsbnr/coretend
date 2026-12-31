@@ -43,8 +43,8 @@ code { display: block; width: fit-content; max-width: 100%; margin-top: .6rem; p
 
 .hero { display: grid; gap: clamp(2rem, 5vh, 3.4rem); padding: clamp(1.4rem, 4vh, 3rem) var(--pad) 0; }
 /* The slogan is the ticket: the slip leaves with the file, the stub stays with you. */
-.pass { --notch: clamp(11px, 1.6vw, 20px); display: grid; grid-template-columns: auto auto; font-size: clamp(2.6rem, 9.4vw, 8.4rem); line-height: .9; color: var(--ct-on-stub); }
-:lang(en) .pass { font-size: clamp(2.3rem, 7.9vw, 7rem); }
+.pass { --notch: clamp(11px, 1.6vw, 20px); display: grid; grid-template-columns: auto auto; font-size: clamp(2.6rem, 7.4vw, 7.8rem); line-height: .9; color: var(--ct-on-stub); }
+:lang(en) .pass { font-size: clamp(2.3rem, 6.6vw, 6.6rem); }
 .pass span { display: grid; place-items: center; padding: .62em .3em .56em; white-space: nowrap; }
 .pass span:first-child { background: var(--ct-on-wall); border-radius: 10px 0 0 10px;
   mask: radial-gradient(circle var(--notch) at 100% 0, #0000 97%, #000) top / 100% 51% no-repeat, radial-gradient(circle var(--notch) at 100% 100%, #0000 97%, #000) bottom / 100% 51% no-repeat; }
@@ -191,7 +191,8 @@ code { display: block; width: fit-content; max-width: 100%; margin-top: .6rem; p
   .hero .number { font-size: 2rem; grid-row: span 2; margin: 0; }
   .hero { padding-bottom: 1.5rem; }
   .stub { padding: 1rem; }
-  .pass, :lang(en) .pass { grid-template-columns: minmax(0, 1fr); font-size: clamp(3.2rem, 17vw, 7rem); }
+  .pass { grid-template-columns: minmax(0, 1fr); font-size: clamp(3.2rem, 17vw, 7rem); }
+  :lang(en) .pass { font-size: clamp(2.8rem, 14vw, 6rem); }
   .pass span { padding: .4em .3em .34em; }
   .pass span:first-child { border-radius: 10px 10px 0 0; mask: radial-gradient(circle var(--notch) at 0 100%, #0000 97%, #000) left / 51% 100% no-repeat, radial-gradient(circle var(--notch) at 100% 100%, #0000 97%, #000) right / 51% 100% no-repeat; }
   .pass span:last-child { border-radius: 0 0 10px 10px; border-left: 0; border-top: 3px dashed color-mix(in srgb, var(--ct-on-stub) 55%, transparent); transform: translateY(5px) rotate(-1.4deg); mask: radial-gradient(circle var(--notch) at 0 0, #0000 97%, #000) left / 51% 100% no-repeat, radial-gradient(circle var(--notch) at 100% 0, #0000 97%, #000) right / 51% 100% no-repeat; }
