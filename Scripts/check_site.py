@@ -35,8 +35,8 @@ for file in sorted(root.rglob('*.html')):
     for link in page.links:
         parsed=urlparse(link)
         # External links allowed: the project's own channels — GitHub (releases, source), its
-        # Homebrew tap and its npm package page.
-        allowed=('https://github.com/ahmetbsbnr/coretend', 'https://github.com/ahmetbsbnr/homebrew-coretend', 'https://www.npmjs.com/package/coretend')
+        # Homebrew tap, its npm package page, its Mac App Store page, and its maker's portfolio.
+        allowed=('https://github.com/ahmetbsbnr/coretend', 'https://github.com/ahmetbsbnr/homebrew-coretend', 'https://www.npmjs.com/package/coretend', 'https://apps.apple.com/', 'https://ahmetbsbnr.com')
         if parsed.scheme == 'javascript' or (parsed.scheme in ('http', 'https') and not link.startswith(allowed)):
             errors.append(f'{file}: external/script link {link}')
         if parsed.scheme or link.startswith('#'): continue
