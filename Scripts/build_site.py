@@ -438,7 +438,7 @@ def footer(lang: str) -> str:
     links = "".join(f'<a href="{route_url(lang, r)}">{escape(c["nav"][r])}</a>' for r in ROUTES if r != "index")
     return f"""<footer class="site-footer">
   <div class="footer-inner">
-    <div><a class="brand" href="{route_url(lang, 'index')}">{MARK}<span>CoreTend</span></a><p>{escape(c['footer'])}<br>{escape(c['maker'])} <a href="{PORTFOLIO}">Ahmet Basbunar</a>. © 2026</p></div>
+    <div><a class="brand" href="{route_url(lang, 'index')}">{MARK}<span>CoreTend</span></a><p>{escape(c['footer'])}<br>{escape(c['maker'])} <a href="{PORTFOLIO}">Ahmet Basbunar</a>. © 2027</p></div>
     <nav aria-label="{escape(c['footer_links'])}">{links}<a href="{REPO}">GitHub</a></nav>
   </div>
 </footer>"""
